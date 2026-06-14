@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #727272;
+  --color-text-placeholder: #A3A3A3;
+  --color-stroke-primary: #E6E6E6;
+  --color-stroke-light: #F5F5F5;
+  --color-fill-tag: #F5F5F5;
+  --color-fill-tag-active: #EEFFF3;
+  --color-stroke-tag-active: #31F777;
+  --color-text-tag-active: #038B36;
+  --color-cta: #038B36;
+  --color-cta-hover: #026D2B;
+  --color-header-bg: #FBFBFB;
+  --color-field-fill: rgba(98,222,15,0.15);
+  --color-field-stroke: #62DE0F;
+}
+
+input::placeholder {
+  color: #A3A3A3;
+}
+
+select option[value=""] {
+  color: #727272;
+}
+
+@keyframes cropDetailsFade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.leaflet-tooltip.field-tooltip {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: white !important;
+  font-family: var(--font-geist-sans), sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.leaflet-container {
+  font-family: var(--font-geist-sans), sans-serif;
+  border-radius: 12px;
+}
+
+@keyframes toastFade {
+  0% { opacity: 0; transform: translate(-50%, 8px); }
+  10% { opacity: 1; transform: translate(-50%, 0); }
+  85% { opacity: 1; transform: translate(-50%, 0); }
+  100% { opacity: 0; transform: translate(-50%, 0); }
+}
+
+.animate-toast-fade {
+  animation: toastFade 3s ease forwards;
+}
